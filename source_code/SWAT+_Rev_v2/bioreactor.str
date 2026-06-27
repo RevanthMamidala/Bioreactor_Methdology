@@ -1,0 +1,4 @@
+bioreactor.str : Reactive Bucket Bioreactor Database
+Name          bio_frac bio_depth porosity design_hrt k_base theta f_age f_carbon design_life min_eff max_eff vmax_base half_sat   description
+CC_BUCKET_49      0.01      1.8     0.35       24.0    1.02  1.053  0.5      1.6         5.0    0.00    0.85      0.0      0.0   "Corn Cob Reactive Bucket Bioreactor"
+WC_FRAC_28      0.01      1.8     0.50       24.0    0.73  1.053  0.5      1.0        10.0    0.00    0.85      0.0      0.0   "Wood Chip Reactive Bucket Bioreactor"
